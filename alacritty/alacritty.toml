@@ -1,0 +1,40 @@
+[env]
+TERM = "xterm-256color"
+
+[window]
+padding.x = 14
+padding.y = 14
+
+decorations = "ButtonLess"
+opacity = 0.8
+# blur = true 
+
+[font]
+size = 24.0
+
+normal = { family = "MesloLGS Nerd Font Mono", style = "Regular" }
+bold = { family = "MesloLGS Nerd Font Mono", style = "Bold" }
+italic = { family = "MesloLGS Nerd Font Mono", style = "Italic" }
+
+[keyboard]
+bindings = [ 
+    { key = "C", mods = "Command", action = "Copy" }, 
+    { key = "V", mods = "Command", action = "Paste" },
+]
+[mouse]
+hide_when_typing = true  
+
+[general]
+import = [
+    # "~/.config/alacritty/themes/themes/gruvbox_dark.toml"
+    # "~/.config/alacritty/themes/themes/solarized_light.toml"
+    # "~/.config/alacritty/themes/themes/ayu_dark.toml"
+     "~/.config/alacritty/themes/themes/hyper.toml"
+    # "~/.config/alacritty/themes/themes/papercolor_dark.toml"
+    # "~/.config/alacritty/themes/themes/rainbow.toml"
+    # "~/.config/alacritty/themes/themes/night_owl.toml"
+    # "~/.config/alacritty/themes/themes/carbonfox.toml"
+    # "~/.config/alacritty/themes/themes/citylights.toml"
+    # "~/.config/alacritty/themes/themes/cyber_punk_neon.toml"
+]
+

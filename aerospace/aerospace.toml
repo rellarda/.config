@@ -1,0 +1,133 @@
+after-login-command = []
+after-startup-command = []
+start-at-login = true 
+enable-normalization-flatten-containers = true
+enable-normalization-opposite-orientation-for-nested-containers = true
+accordion-padding = 30
+default-root-container-layout = 'tiles'
+default-root-container-orientation = 'auto'
+on-focus-changed = 'move-mouse window-lazy-center'
+automatically-unhide-macos-hidden-apps = false
+
+[key-mapping]
+    preset = 'qwerty'
+
+[gaps]
+    inner.horizontal = 23 
+    inner.vertical =   23 
+    outer.left =       23 
+    outer.bottom =     23 
+    outer.top =        23
+    outer.right =      23
+
+[mode.main.binding]
+    cmd-i= 'layout tiles horizontal'
+    cmd-u= 'layout accordion horizontal'
+
+    cmd-h = 'focus left'
+    cmd-j = 'focus down'
+    cmd-k = 'focus up'
+    cmd-l = 'focus right'
+
+    cmd-shift-h = 'move left'
+    cmd-shift-j = 'move down'
+    cmd-shift-k = 'move up'
+    cmd-shift-l = 'move right'
+
+    alt-s = 'workspace s'
+    alt-a = 'workspace a'
+    alt-t = 'workspace t'
+    alt-c = 'workspace c'
+    alt-w = 'workspace w'
+    alt-f = 'workspace f'
+    alt-p = 'workspace p'
+    alt-e = 'workspace e'
+    alt-z = 'workspace z'
+    alt-r = 'workspace r'
+    alt-1 = 'workspace 1'
+    alt-v = 'workspace v'
+
+    cmd-shift-s = ['move-node-to-workspace s', 'workspace s']
+    cmd-shift-a = ['move-node-to-workspace a', 'workspace a']
+    cmd-shift-t = ['move-node-to-workspace t', 'workspace t']
+    cmd-shift-c = ['move-node-to-workspace c', 'workspace c']
+    cmd-shift-w = ['move-node-to-workspace w', 'workspace w']
+    cmd-shift-f = ['move-node-to-workspace f', 'workspace f']
+    cmd-shift-p = ['move-node-to-workspace p', 'workspace p']
+    cmd-shift-e = ['move-node-to-workspace e', 'workspace e']
+    cmd-shift-z = ['move-node-to-workspace z', 'workspace z']
+    cmd-shift-r = ['move-node-to-workspace r', 'workspace r']
+    cmd-shift-1 = ['move-node-to-workspace 1', 'workspace 1']
+    cmd-shift-v = ['move-node-to-workspace v', 'workspace v']
+
+    alt-tab = 'workspace-back-and-forth'
+    alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
+    cmd-shift-enter = 'fullscreen'
+    cmd-shift-semicolon = 'mode service'
+
+    
+[mode.service.binding]
+    esc = ['reload-config', 'mode main']
+    backspace = ['close-all-windows-but-current', 'mode main']
+    f = ['layout floating tiling', 'mode main'] 
+    alt-cmd-h = ['join-with left', 'mode main']
+    alt-cmd-j = ['join-with down', 'mode main']
+    alt-cmd-k = ['join-with up', 'mode main']
+    alt-cmd-l = ['join-with right', 'mode main']
+
+[[on-window-detected]]
+if.app-id = "com.apple.Safari"
+run = "move-node-to-workspace s"
+
+[[on-window-detected]]
+if.app-id = "com.microsoft.Excel"
+run = "move-node-to-workspace e"
+
+[[on-window-detected]]
+if.app-id = "com.microsoft.Word"
+run = "move-node-to-workspace w"
+
+[[on-window-detected]]
+if.app-id = "ru.keepcoder.Telegram"
+run = "move-node-to-workspace t"
+
+[[on-window-detected]]
+if.app-id = "com.apple.iCal"
+run = "move-node-to-workspace c"
+
+[[on-window-detected]]
+if.app-id = "com.apple.finder"
+run = "move-node-to-workspace f"
+
+[[on-window-detected]]
+if.app-id = "us.zoom.xos"
+run = "move-node-to-workspace z"
+
+[[on-window-detected]]
+if.app-id = "org.alacritty"
+run = "move-node-to-workspace a"
+
+[[on-window-detected]]
+if.app-id = "com.jetbrains.pycharm.ce"
+run = "move-node-to-workspace p"
+
+[[on-window-detected]]
+if.app-id = "com.apple.Preview"
+run = "move-node-to-workspace p"
+
+[[on-window-detected]]
+if.app-id = "com.apple.reminders"
+run = "move-node-to-workspace r"
+
+[[on-window-detected]]
+if.app-id = "org.videolan.vlc"
+run = "move-node-to-workspace v"
+
+[[on-window-detected]]
+if.app-id = "com.apple.freeform"
+run = "move-node-to-workspace f"
+
+[[on-window-detected]]
+if.app-id = "com.apple.freeform"
+run = "move-node-to-workspace f"
+
